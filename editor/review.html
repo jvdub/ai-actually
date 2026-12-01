@@ -48,11 +48,18 @@ function render(){
  const l=document.createElement("label");l.textContent="Evidence stage";const sel=document.createElement("select");
  ["Deployed use","Pilot","Research","Announcement"].forEach(v=>{const o=document.createElement("option");o.textContent=v;o.value=v;sel.append(o)});
  sel.value=s.stage;sel.disabled=current.status==="published";sel.onchange=()=>{s.stage=sel.value;changed()};l.append(sel);box.append(l);
- field(box,s,"summary","What happened",true);field(box,s,"ai_role","AI’s role",true);field(box,s,"why_it_matters","Why it matters",true);field(box,s,"caveat","What readers should keep in mind",true);
+ field(box,s,"summary","What happened",true);field(box,s,"ai_role","AI’s role",true);field(box,s,"why_it_matters","Why it matters",true);field(box,s,"caveat","Evidence limits",true);field(box,s,"my_take","My take",true);
  const details=document.createElement("details");const sum=document.createElement("summary");sum.textContent="Sources and timing";details.append(sum);box.append(details);
  field(details,s,"source_date","Source publication date (YYYY-MM-DD)");field(details,s,"event_date","When the event happened");sourceFields(details,s.sources);
  });
  action(f,"Add a story",()=>{current.stories.push({title:"",topic:"",stage:"Research",source_date:current.window_end,event_date:"",summary:"",ai_role:"",why_it_matters:"",caveat:"",sources:[{title:"",url:"",note:""}]});changed();render()});
+ if(current.historical_story){
+ const box=document.createElement("section");box.className="story";f.append(box);
+ const h=document.createElement("h2");h.textContent="From the archive";box.append(h);
+ field(box,current.historical_story,"title","Historical headline");
+ field(box,current.historical_story,"caveat","Evidence limits",true);
+ field(box,current.historical_story,"my_take","My take",true);
+ }
  const factsHeading=document.createElement("h2");factsHeading.textContent="Two facts, with context";f.append(factsHeading);
  if(!current.facts&&current.status!=="published")action(f,"Add the two fact cards",()=>{current.facts=["AI","Data centers"].map(topic=>({topic,title:"",claim:"",context:"",as_of:"",checked_on:"",sources:[{title:"",url:"",note:""}]}));changed();render()});
  (current.facts||[]).forEach(fact=>{

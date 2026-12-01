@@ -1,0 +1,139 @@
+{
+  "slug": "2026-12-01",
+  "kind": "issue",
+  "number": "012",
+  "date": "2026-12-01",
+  "status": "published",
+  "title": "What AI tools make possible, and when to slow down",
+  "description": "A frontier training delay, a satellite map for conservation fieldwork, and two amateur planet searches.",
+  "subject": "AI, Actually · What AI tools make possible, and when to slow down",
+  "intro": "This week, a leading AI developer says it’s taking extra time for safety work, conservation researchers map places worth checking on foot, and two amateur astronomers find new leads in public telescope data.",
+  "window_start": "2026-11-24",
+  "window_end": "2026-11-30",
+  "research_notes": "Prepared November 30 for the December 1 edition. The final Denver calendar day was still in progress at review. Check for material late developments before publication. The DOE Genesis Mission anniversary mostly recaps milestones, and the climate mitigation research agenda proposes future work. The astronomy story follows last week’s Kepler archive item with two newly reported citizen-science projects. OpenAI’s account supplies the reported findings and the SETI researcher’s statement. No independent confirmation of a planet was found. Anthropic’s reported training schedule is a first-party account, with the announcement date cross-checked against AP. The conservation paper had an earlier provisional abstract. This story covers publication of the full paper on November 26. No field-confirmed conservation outcomes are claimed.",
+  "stories": [
+    {
+      "title": "Anthropic says it pushed back training for its next model",
+      "topic": "AI safety",
+      "stage": "Announcement",
+      "source_date": "2026-11-30",
+      "event_date": "Dario Amodei disclosed the delay on November 30, 2026. The exact decision date was unspecified.",
+      "summary": "Anthropic CEO Dario Amodei says the company moved the start of training for its next model from November to January at the earliest. He says the company wants more time to protect the model from theft and improve how reliably it follows intended goals and constraints.",
+      "ai_role": "The decision concerns the initial training of Anthropic’s next frontier model. The company says smaller-scale internal research continues.",
+      "why_it_matters": "A delay gives researchers time to work on safeguards before training a more capable model.",
+      "caveat": "The schedule and rationale come from the company. The effects of the safety work are still unknown.",
+      "caveat_in_sources": true,
+      "sources": [
+        {
+          "title": "Dario Amodei · We Must Pace the Frontier, Part 2",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "note": "Item 5 and footnote 8 state the delay, reasons and scope."
+        },
+        {
+          "title": "Associated Press · Anthropic delays training",
+          "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+          "note": "November 30 reporting on the timing and scope of the announcement."
+        }
+      ],
+      "my_take": "This is a bit of a two-edged sword. Companies sometimes need to slow down to deliver the value their customers want in a way that’s sustainable for the business. Security and model improvements are both good reasons to delay, but that also opens a window for competitors to catch up or gain market share."
+    },
+    {
+      "title": "Satellite images point to places conservation teams could check on foot",
+      "topic": "Conservation",
+      "stage": "Research",
+      "source_date": "2026-11-26",
+      "event_date": "The full paper appeared on November 26, 2026, after an earlier provisional abstract.",
+      "summary": "A study of Zimbabwe’s Midlands Black Rhino Conservancy used years of satellite images to map changes in land cover and flag places where conditions may be shifting.",
+      "ai_role": "An image model analyzed observations from multiple Sentinel satellites over time. The researchers used its outputs to map possible ecological changes.",
+      "why_it_matters": "The maps could help conservation teams decide where to send people to check conditions on the ground.",
+      "caveat": "The researchers say the flagged locations still need field confirmation. Some labels used to test the model may have been influenced by preliminary model results.",
+      "caveat_in_sources": true,
+      "sources": [
+        {
+          "title": "Frontiers in Remote Sensing · Full paper via Rhino Resource Center",
+          "url": "https://rhinoresourcecenter.com/wp-content/uploads/2026/11/Mukomberanwa-et-al.-2026-Next-generation-vision-transformer-based-architectures-trained-on-multi-year-sentinel-time-series-fo.pdf#page=1",
+          "note": "Abstract, sections 4.3–4.4 and conclusion explain the maps and limitations."
+        }
+      ],
+      "my_take": "This is a great way to aid conservation efforts. I wouldn’t be surprised to see more projects use maps like these to make better use of their field teams’ time once they get the green light."
+    },
+    {
+      "title": "Two amateur astronomers turn public telescope data into leads",
+      "topic": "Astronomy",
+      "stage": "Research",
+      "source_date": "2026-11-24",
+      "event_date": "OpenAI reported the searches on November 24, 2026. The telescope observations were already in public archives.",
+      "summary": "OpenAI engineer Kevin Bond and startup founder Ethan Byrd looked for tiny, recurring dips in starlight that might come from planets crossing in front of their stars. OpenAI reports that a SETI Institute astronomer independently recovered two of Bond’s signals and that Byrd submitted one candidate for further analysis.",
+      "ai_role": "Bond used Codex and Byrd used Astra to help write search software for public telescope data, including observations from NASA’s Kepler and TESS missions.",
+      "why_it_matters": "Last week’s archive story showed researchers finding a planet in old telescope data. This week’s example shows how people outside professional astronomy can bring testable leads to researchers.",
+      "caveat": "Other stars and instrument effects can mimic a transit. The signals are still candidates.",
+      "caveat_in_sources": true,
+      "sources": [
+        {
+          "title": "OpenAI · Searching for distant planets with Astra",
+          "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
+          "note": "Search methods, attributed SETI confirmation of signals, and candidate status."
+        }
+      ],
+      "my_take": "AI can make it easier for amateur enthusiasts to turn an idea into a search they can actually run. That can save time and help level the playing field wherever people need to work with data or write software. This is one example in an exciting space."
+    }
+  ],
+  "historical_story": {
+    "title": "From the archive — Thousands of free audiobooks from old e-books",
+    "topic": "Accessibility",
+    "stage": "Deployed use",
+    "source_date": "2023-12-10",
+    "event_date": "Project Gutenberg described the 2023 release in its December 2023 newsletter.",
+    "summary": "Project Gutenberg, Microsoft and MIT released thousands of free audiobooks based on Project Gutenberg e-books.",
+    "ai_role": "A neural text-to-speech system read aloud text extracted automatically from the e-books.",
+    "why_it_matters": "The collection gave readers a free way to listen to thousands of books.",
+    "caveat": "The project warns that some recordings may contain errors or unusual pronunciations.",
+    "caveat_in_sources": true,
+    "sources": [
+      {
+        "title": "Project Gutenberg · December 2023 newsletter",
+        "url": "https://www.gutenbergnews.org/2023/pg-monthly-newsletter-december-2023/",
+        "note": "Lists the 2023 collection and distribution channels."
+      },
+      {
+        "title": "Project Gutenberg Open Audiobook Collection",
+        "url": "https://marhamilresearch4.blob.core.windows.net/gutenberg-public/Website/index.html",
+        "note": "About and Accountability describe the method and limitations."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "title": "Face-matching errors varied across groups",
+      "topic": "AI",
+      "claim": "In NIST’s 2019 evaluation of face-matching software, false matches in one-to-one comparisons were often 10 to 100 times as frequent for Asian and African American faces as for white faces, depending on the algorithm.",
+      "context": "A false match is when software treats two different people as the same person. NIST also found exceptions, including some algorithms developed in Asia.",
+      "as_of": "NIST’s 2019 evaluation of 189 algorithms using U.S. government photo collections",
+      "checked_on": "2026-11-30",
+      "sources": [
+        {
+          "title": "NIST · Demographic effects in face recognition",
+          "url": "https://www.nist.gov/news-events/news/2019/12/nist-study-evaluates-effects-race-age-sex-face-recognition-software",
+          "note": "Methods and numbered findings 1–3 give the scope, error ratios and exceptions."
+        }
+      ]
+    },
+    {
+      "title": "Data-center electricity use is geographically concentrated",
+      "topic": "Data centers",
+      "claim": "The International Energy Agency estimated that the United States accounted for 45% of global data-center electricity use in 2024, followed by China at 25% and Europe at 15%.",
+      "context": "The estimates cover data centers serving all workloads, including AI. The IEA also reported that nearly half of U.S. data-center capacity was concentrated in five regional clusters.",
+      "as_of": "2024 global estimates published in the IEA’s 2025 report",
+      "checked_on": "2026-11-30",
+      "sources": [
+        {
+          "title": "IEA · Energy and AI executive summary",
+          "url": "https://www.iea.org/reports/energy-and-ai/executive-summary",
+          "note": "The section on local electricity impacts gives the country and region shares and capacity concentration."
+        }
+      ]
+    }
+  ],
+  "feature_slug": "why-ai-takes-your-side",
+  "reviewed_sha256": "a05edc8cc6d178b6f7e9123c096d1e4c633241cb30bae7df06175606a8e5ae5e"
+}

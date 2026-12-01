@@ -1,0 +1,77 @@
+{
+  "slug": "when-washington-weighs-in-on-an-ai-ceo",
+  "kind": "feature",
+  "date": "2026-11-24",
+  "status": "published",
+  "title": "When Washington weighs in on who runs an AI company",
+  "description": "Jensen Huang’s return to Nvidia shows how national security, board independence and market pressure can pull in different directions.",
+  "body": "Nvidia’s stock fell about 7.6% the day it announced Jensen Huang was leaving. When Nvidia announced he was coming back on November 23, the stock closed up 31.5%. That’s a huge move. It still didn’t make up all the ground Nvidia had lost since his departure. And on that first day, the S&P 500 and Nasdaq Composite each fell less than half a percent. Nvidia’s stock and the market as a whole were telling different stories. [Reuters · November 12 closing markets](https://www.investing.com/news/economy-news/asian-stocks-fragile-nvidia-plummets-as-board-to-decide-ceos-fate-5020170) [Reuters · November 23 closing markets](https://live.euronext.com/en/financial-news/huang-returns-nvidia-ceo-after-trump-intervention-abrupt-board-reversal)\n\nThe part I keep coming back to is how he got his job back.\n\nNvidia’s board accepted Huang’s resignation on November 11 and reinstated him on November 22. President Trump publicly urged Nvidia to bring him back and took credit afterward. Nvidia said its directors heard from senior U.S. officials and concluded that Huang’s return posed no national security risk. The company also said it would keep cooperating with government investigations and inquiries. We know who voted to bring Huang back. We don’t know what officials told those directors in private. [Nvidia Form 8-K · resignation](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm) [Nvidia Form 8-K · reinstatement](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) [Nvidia · November 23 announcement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx) [Associated Press · Huang’s return](https://apnews.com/article/fce355eac6dd81677f3005578c5c8ca4)\n\n## What could the government tell the board?\n\nImagine you’re on Nvidia’s board. You’re trying to figure out whether bringing back your CEO creates a national security risk. You know the business. Federal agencies may know things about the security question that you don’t. Would you want to hear from them? I would.\n\nThere’s a reason the government cares about this company. Just days before Huang returned, the Commerce Department announced a rule addressing who can remotely access advanced U.S. chips and servers. Those chips matter to customers, suppliers, and government programs. If a leadership change could disrupt work the public depends on, it’s reasonable for officials to ask how that work would continue and share information that could help. [Commerce Department · November 16 chip access rule](https://www.bis.gov/sites/default/files/documents/BIS%20Issues%20Rule%20Addressing%20Remote%20Access%20to%20American%20Super%20Intelligence%20Technology.pdf)\n\n## What happens when the president asks for a specific CEO?\n\nPut yourself back in that board meeting. The president wants you to rehire someone. His administration also has a say in where you can sell some of your most advanced products. How easy is it to hear that as an ordinary suggestion?\n\nUnder Delaware corporate law, the board oversees the company, and officers are selected as its bylaws or board prescribe. A security briefing can answer one question for directors. They still have to decide whether they trust the executive’s judgment, how they’ll oversee the company, and who could run it next. Shareholders need to know who owns those decisions, especially if they don’t work out. [Delaware General Corporation Law](https://delcode.delaware.gov/title8/c001/sc004/index.html) [Nvidia · November 23 announcement](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx)\n\n## We’ve seen this episode before\n\nDave Itzkoff marked Huang’s return with a Muppets image and the caption “And Jensen Huang, who was NOT fired.” Nvidia’s filing says the board accepted Huang’s resignation. [Dave Itzkoff · November 23 post](https://x.com/ditzkoff/status/2124873209837490482) [Nvidia Form 8-K · resignation](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm)\n\nSilicon Valley’s shortest job search might be the one where you end up back at your old desk. In November 2023, OpenAI’s nonprofit board fired Sam Altman. Within days he was on his way back as CEO, and OpenAI ended up with a reworked board. Most employees had threatened to quit, and Microsoft backed his return. The U.K. competition regulator found Microsoft was influential and credited employees and executives with important roles too. [OpenAI · November 17, 2023 leadership announcement](https://openai.com/index/openai-announces-leadership-transition/) [OpenAI · November 29, 2023 return announcement](https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/) [U.K. Competition and Markets Authority · Microsoft and OpenAI decision](https://assets.publishing.service.gov.uk/media/67fe26ef712bf73dea135449/____Full_text_decision__.pdf)\n\nIn both cases, the board had the formal power to make the decision. The Altman episode shows how much leverage employees and a business partner can have. The Nvidia episode shows what happens when the person pressing for a particular outcome also leads the government that regulates the business.\n\n## Where I’d draw the line\n\nI don’t think the government should have a say in who a company hires or fires. I do want agencies to enforce export rules and give directors relevant security information. Even taking an ownership stake can come with explicit limits. In 2025, Intel announced a federal investment agreement that gave the government no board seat or other governance rights. [Commerce Department · November 16 chip access rule](https://www.bis.gov/sites/default/files/documents/BIS%20Issues%20Rule%20Addressing%20Remote%20Access%20to%20American%20Super%20Intelligence%20Technology.pdf) [Intel · August 2025 investment agreement](https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-and-trump-administration-reach-historic-agreement.html)\n\nIn Nvidia’s case, I’d like to know what the government could tell the board that it didn’t already know, and how the directors reached their own decision after hearing it. The stock chart can tell us how investors felt about getting Huang back. I’d still want to hear from the people who voted to bring him back.",
+  "sources": [
+    {
+      "title": "Nvidia Form 8-K · resignation",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+      "note": "Item 5.02 dates the board’s acceptance to November 11."
+    },
+    {
+      "title": "Nvidia Form 8-K · reinstatement",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+      "note": "Item 5.02 dates the board action to November 22."
+    },
+    {
+      "title": "Nvidia · November 23 announcement",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Board-Reinstates-Jensen-Huang-as-President-CEO-and-Board-Director/default.aspx",
+      "note": "Describes government input, board assessment, ongoing inquiries and the independent board committee."
+    },
+    {
+      "title": "Associated Press · Huang’s return",
+      "url": "https://apnews.com/article/fce355eac6dd81677f3005578c5c8ca4",
+      "note": "Reports Trump’s public statements, the board’s earlier position and the sequence of events."
+    },
+    {
+      "title": "Reuters · November 12 closing markets",
+      "url": "https://www.investing.com/news/economy-news/asian-stocks-fragile-nvidia-plummets-as-board-to-decide-ceos-fate-5020170",
+      "note": "Reports Nvidia’s decline and smaller broad-index declines."
+    },
+    {
+      "title": "Reuters · November 23 closing markets",
+      "url": "https://live.euronext.com/en/financial-news/huang-returns-nvidia-ceo-after-trump-intervention-abrupt-board-reversal",
+      "note": "Reports the 31.5% close-to-close gain and remaining losses."
+    },
+    {
+      "title": "Commerce Department · November 16 chip access rule",
+      "url": "https://www.bis.gov/sites/default/files/documents/BIS%20Issues%20Rule%20Addressing%20Remote%20Access%20to%20American%20Super%20Intelligence%20Technology.pdf",
+      "note": "Announces the interim rule addressing remote access to advanced chips and servers."
+    },
+    {
+      "title": "Delaware General Corporation Law",
+      "url": "https://delcode.delaware.gov/title8/c001/sc004/index.html",
+      "note": "Sections 141(a) and 142 describe board management and officer selection."
+    },
+    {
+      "title": "Intel · August 2025 investment agreement",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/corporate/intel-and-trump-administration-reach-historic-agreement.html",
+      "note": "Announced terms specify passive ownership and no government board representation."
+    },
+    {
+      "title": "OpenAI · November 17, 2023 leadership announcement",
+      "url": "https://openai.com/index/openai-announces-leadership-transition/",
+      "note": "The nonprofit board announces Altman’s departure as CEO."
+    },
+    {
+      "title": "OpenAI · November 29, 2023 return announcement",
+      "url": "https://openai.com/index/sam-altman-returns-as-ceo-openai-has-a-new-initial-board/",
+      "note": "Confirms Altman’s return and names the new initial board."
+    },
+    {
+      "title": "U.K. Competition and Markets Authority · Microsoft and OpenAI decision",
+      "url": "https://assets.publishing.service.gov.uk/media/67fe26ef712bf73dea135449/____Full_text_decision__.pdf",
+      "note": "Paragraph 55 assesses the roles of Microsoft, employees and executives in the reinstatement."
+    },
+    {
+      "title": "Dave Itzkoff · November 23 post",
+      "url": "https://x.com/ditzkoff/status/2124873209837490482",
+      "note": "Caption and image inspected in the editor-supplied screenshot. Used as commentary."
+    }
+  ],
+  "reviewed_sha256": "e4b58d1f004150cda8260187c6d194ba1abc7cb15df0403f52ce80f7f5361ff6"
+}

@@ -97,6 +97,9 @@
               ],
               "additionalProperties": false
             }
+          },
+          "my_take": {
+            "type": "string"
           }
         },
         "required": [

@@ -1,0 +1,124 @@
+{
+  "slug": "2026-11-10",
+  "kind": "issue",
+  "number": "009",
+  "date": "2026-11-10",
+  "status": "published",
+  "title": "Where AI can lend a hand",
+  "description": "Heart-rhythm monitoring, guided learning in classrooms, and coding assistants that know when to ask.",
+  "intro": "Sometimes useful help means noticing a signal someone might miss. Sometimes it means walking a student through a problem or pausing to ask a question. This week, a heart-monitoring trial, a classroom rollout, and a coding experiment show what those kinds of help can look like.",
+  "window_start": "2026-11-03",
+  "window_end": "2026-11-09",
+  "stories": [
+    {
+      "title": "AI-guided monitoring found more heart-rhythm abnormalities",
+      "topic": "Heart health",
+      "stage": "Research",
+      "source_date": "2026-11-07",
+      "event_date": "Published or announced November 07, 2026.",
+      "summary": "In a randomized trial of about 14,700 people, the study detected a new rhythm abnormality or related warning sign in 54 people in the intervention group and 35 in the control group.",
+      "ai_role": "AI analyzed ECGs to identify people at higher risk and guide follow-up rhythm monitoring.",
+      "why_it_matters": "Targeted monitoring can give clinicians another chance to catch intermittent rhythm problems.",
+      "caveat": "Reclassifying one event would have moved the result below the conventional threshold for statistical significance. The study did not establish better patient outcomes.",
+      "sources": [
+        {
+          "title": "AI-guided monitoring found more heart-rhythm abnormalities",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42998297/",
+          "note": "Primary source for the development and its scope."
+        }
+      ],
+      "my_take": "Humans are good at pattern recognition, but that breaks down as the data changes and grows. Looking at EKG graphs is a great example of this. Look at a few and we can pick up obvious patterns. Look at 10,000? The time alone is prohibitive. But computers are great with data especially as it scales to larger and more abstract datasets. This is a fantastic use of AI to pick up things doctors may have missed."
+    },
+    {
+      "title": "Google Classroom adds AI that walks students through assignments",
+      "topic": "Education",
+      "stage": "Deployed use",
+      "source_date": "2026-11-03",
+      "event_date": "Published or announced November 03, 2026.",
+      "summary": "Google made Guided Learning available globally in Classroom for teacher-assigned activities.",
+      "ai_role": "The AI guides students through class material, and the tool gives teachers a view of where the class might need more support.",
+      "why_it_matters": "Teachers can decide where guided AI help fits into their own assignments.",
+      "caveat": "The rollout announcement does not establish how much students learn using the feature across classrooms.",
+      "sources": [
+        {
+          "title": "Google Classroom adds AI that walks students through assignments",
+          "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/",
+          "note": "Primary source for the development and its scope."
+        }
+      ],
+      "my_take": "AI in education is such an interesting topic. On the one hand, students can abuse it and undermine their education. On the other, it can be a great asset and tool in the education process. This is a promising new product that can help us find a space for AI in schools."
+    },
+    {
+      "title": "A small experiment got coding assistants to ask before guessing",
+      "topic": "AI oversight",
+      "stage": "Research",
+      "source_date": "2026-11-05",
+      "event_date": "Snorkel published the experiment on November 5.",
+      "summary": "When coding assistants faced an ambiguous instruction in a controlled test, they asked for clarification in 127 of 180 runs with default settings and 180 of 180 when configured to check in with users.",
+      "ai_role": "Six AI models handled a simulated file-editing task under different settings.",
+      "why_it_matters": "An assistant that asks which file to edit gives the person who assigned the work a chance to prevent a wrong change.",
+      "caveat": "The 180-run comparisons come from one condition in a larger experiment. They cannot tell us how often assistants ask in everyday work.",
+      "sources": [
+        {
+          "title": "Snorkel experiment",
+          "url": "https://snorkel.ai/blog/reward-hacking-coding-agents-peek-or-ask/",
+          "note": "November 5; Figure 2, main results and methods."
+        }
+      ],
+      "my_take": "For anyone that's used AI to do a long-running task, you've probably encountered a time where you've either had to interrupt the agent or you've wished it would've stopped and asked before bulldozing on. While maybe not the most impactful story this week, this shows meaningful progress in a common failure for AI agents."
+    }
+  ],
+  "historical_story": {
+    "title": "Machine learning helped cool a Google data center",
+    "topic": "Industrial efficiency",
+    "stage": "Pilot",
+    "source_date": "2016-07-20",
+    "event_date": "Google reported the live-site test on July 20, 2016.",
+    "summary": "Google and DeepMind reported that a machine-learning system reduced cooling energy use by 40% in a test at an operating data center.",
+    "ai_role": "Models used readings from the facility to recommend more efficient cooling settings within operating limits.",
+    "why_it_matters": "The test showed how software could help existing equipment use less energy.",
+    "caveat": "The 40% figure applies to cooling energy at the test site.",
+    "sources": [
+      {
+        "title": "Google and DeepMind live-site test",
+        "url": "https://blog.google/company-news/outreach-and-initiatives/environment/deepmind-ai-reduces-energy-used-for/",
+        "note": "July 20, 2016; live-site test and cooling-energy denominator."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "topic": "AI",
+      "title": "One measure of AI capability got much cheaper",
+      "claim": "Stanford’s AI Index tracked the listed price of querying a model at roughly GPT-3.5’s score on a multiple-choice knowledge test. It fell from $20 to $0.07 per million tokens between November 2022 and October 2024.",
+      "context": "The models scored similarly on that test. Their performance on any particular job may differ.",
+      "as_of": "2025 Stanford AI Index, using November 2022 and October 2024 prices",
+      "checked_on": "2026-11-09",
+      "sources": [
+        {
+          "title": "Stanford AI Index, research and development",
+          "url": "https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development?trk=public_post_comment-text",
+          "note": "Highlight 6 gives the prices, dates and MMLU benchmark scope."
+        }
+      ]
+    },
+    {
+      "topic": "Data centers",
+      "title": "Cooling takes a different share of electricity at different sites",
+      "claim": "The IEA puts cooling at around 7% of electricity use in efficient hyperscale data centers and over 30% in less efficient enterprise facilities.",
+      "context": "These are shares of each facility’s electricity use. A smaller share can still represent more electricity at a larger facility.",
+      "as_of": "IEA Energy and AI (2025), equipment comparison for 2024",
+      "checked_on": "2026-11-09",
+      "sources": [
+        {
+          "title": "IEA Energy and AI",
+          "url": "https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai",
+          "note": "What is a data centre? section gives cooling shares by facility type."
+        }
+      ]
+    }
+  ],
+  "subject": "AI, Actually: Where AI can lend a hand",
+  "feature_slug": "what-happens-when-you-ask-ai",
+  "reviewed_sha256": "ece34d4fa1b6a13ad8c00040f4c60b8d24c37974fab166864fd0f919007eea96"
+}

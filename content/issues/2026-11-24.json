@@ -1,0 +1,134 @@
+{
+  "slug": "2026-11-24",
+  "kind": "issue",
+  "number": "011",
+  "date": "2026-11-24",
+  "status": "published",
+  "title": "Where AI can help people see what they’re missing",
+  "description": "A weather pilot in Malawi, a second look at routine chest X-rays, and a way to map sidewalk barriers.",
+  "subject": "AI, Actually · Where AI can help people see what they’re missing",
+  "intro": "This week we look at three practical problems. Can a national weather service run AI forecasts on its own hardware? Can a routine chest X-ray prompt a closer look? And can a city spot stretches of sidewalk that are hard to navigate in a wheelchair?",
+  "window_start": "2026-11-17",
+  "window_end": "2026-11-23",
+  "feature_slug": "when-washington-weighs-in-on-an-ai-ceo",
+  "research_notes": "Chest X-ray figures are attributed to ASCO’s conference coverage. The ESMO abstract was inaccessible and needs direct review before approval. HeiGIT’s researcher-authored report supports the sidewalk summary. The publisher’s DOI could not be opened. Riemann remains available for a future explainer. The Nvidia governance deep dive is linked for editorial review.",
+  "stories": [
+    {
+      "title": "Malawi tests AI weather forecasts on local hardware",
+      "topic": "Weather",
+      "stage": "Pilot",
+      "source_date": "2026-11-19",
+      "event_date": "ECMWF reported on the redesigned pilot on November 19, 2026, following an initial deployment in 2025.",
+      "summary": "Malawi’s weather service is testing a portable forecasting package that runs on desktop-class hardware. The project brings together Malawi’s forecasters, Norway’s meteorological service and the European Centre for Medium-Range Weather Forecasts.",
+      "ai_role": "The software runs a pretrained AI forecasting model tuned for Africa with local input.",
+      "why_it_matters": "Forecasters can run the model themselves and explore outputs relevant to local decisions about extreme weather.",
+      "caveat": "The system relies on externally generated starting conditions. The pilot is evaluating forecast accuracy and usefulness for warning decisions.",
+      "caveat_in_sources": true,
+      "sources": [
+        {
+          "title": "ECMWF · Forecast-in-a-Box",
+          "url": "https://www.ecmwf.int/en/about/media-centre/news/2026/forecast-box-piloting-portable-solution-running-ai-weather-forecasts",
+          "note": "Describes the redesigned system, the Malawi pilot and its reliance on initial conditions."
+        }
+      ],
+      "my_take": "Africa is often overlooked when designing and building product. AI enables us to more easily customize things to unique geographies and use cases. This makes it easier for us to adjust forecasting models to the unique climates of Africa. Better forecasting and weather predictions can lead to earlier warnings in case of severe weather which could help save lives."
+    },
+    {
+      "title": "A second look at routine chest X-rays",
+      "topic": "Health",
+      "stage": "Research",
+      "source_date": "2026-11-19",
+      "event_date": "ASCO reported on the conference findings on November 19, 2026. The study analyzed images taken from January 2025 through August 2026.",
+      "summary": "Across 41 hospitals in Central and Eastern Europe, a study analyzed nearly 495,000 routine chest X-rays. According to ASCO’s conference coverage, the pathway identified 209 previously undiagnosed malignancies.",
+      "ai_role": "Software flagged possible abnormalities. Radiologists reviewed images and referred suspicious findings for diagnostic workup.",
+      "why_it_matters": "A routine X-ray taken for another reason can give clinicians a chance to spot a potential problem and follow up.",
+      "caveat": "The 209 cases are the yield of the whole pathway. The study as reported gives no estimate of how many additional cases the AI found compared with usual care.",
+      "caveat_in_sources": true,
+      "sources": [
+        {
+          "title": "ASCO · AI-assisted review of routine chest X-rays",
+          "url": "https://ascoai.org/articles/2026/11/ai-assisted-routine-chest-x-rays-may-expand-opportunities-for-lung-cancer-detection/",
+          "note": "Study Details and Key Findings describe the workflow, denominator and detection yield."
+        }
+      ],
+      "my_take": "One thing AI can be very good at is picking up on things that humans miss. Humans get tired, get rushed, and otherwise cut corners at times. AI doesn't suffer from those same things. In fact, using AI as a second set of eyes is a fantastic way to get value out of it."
+    },
+    {
+      "title": "Street photos help map barriers for wheelchair users",
+      "topic": "Accessibility",
+      "stage": "Research",
+      "source_date": "2026-11-18",
+      "event_date": "The research team described its method and tests on November 18, 2026.",
+      "summary": "Researchers used street-level photos and terrain data to estimate sidewalk width, surface conditions and slope. They checked the method against aerial imagery in Łódź, Poland, and applied it in Heidelberg, Germany.",
+      "ai_role": "Computer vision extracts sidewalk features from street images. The method combines them with slope estimates from terrain data.",
+      "why_it_matters": "Cities could use the maps to find stretches of sidewalk where an inspection or repair would make a difference.",
+      "caveat": "The index leaves out crossings, curb cuts and temporary conditions such as snow. Those details can decide whether a route is usable.",
+      "caveat_in_sources": true,
+      "sources": [
+        {
+          "title": "HeiGIT · Wheelchair accessibility from street-level imagery",
+          "url": "https://heigit.org/from-street-level-imagery-to-actionable-mobility-metrics-a-deep-learning-framework-for-computing-wheelchair-accessibility-from-pedestrian-sidewalk-infrastructure-features/",
+          "note": "Methods, validation in Łódź, application in Heidelberg and limitations."
+        }
+      ],
+      "my_take": "As inclusive as we try to be, there are many obstacles those with disabilities face. What's a simple walk to the corner market for you could be an impossible task for those with movement impediments. The monumental task of identifying this information and recording it is made much simpler with computer vision and models trained to fined obstacles like this making it easier for those with disabilities to understand if a simple trip to the store really will be simple or if it'll be significant challenge."
+    }
+  ],
+  "historical_story": {
+    "title": "From the archive: A new planet hiding in old telescope data",
+    "topic": "Astronomy",
+    "stage": "Research",
+    "source_date": "2017-12-14",
+    "event_date": "NASA announced Kepler-90i on December 14, 2017.",
+    "summary": "Researchers found an eighth planet around Kepler-90 by taking a fresh look at measurements NASA’s Kepler telescope had already collected.",
+    "ai_role": "A neural network ranked faint signals that looked like a planet passing in front of its star. Researchers assessed the promising signals.",
+    "why_it_matters": "The discovery showed that archived observations could still yield planets when researchers had a better way to sift through them.",
+    "caveat": "The search targeted known multiplanet systems, and a model score alone could not establish that a planet was there.",
+    "caveat_in_sources": true,
+    "sources": [
+      {
+        "title": "NASA · Kepler-90i announcement",
+        "url": "https://www.nasa.gov/news-release/artificial-intelligence-nasa-data-used-to-discover-eighth-planet-circling-distant-star/",
+        "note": "Discovery and search scope."
+      },
+      {
+        "title": "Shallue and Vanderburg · Identifying exoplanets with deep learning",
+        "url": "https://arxiv.org/abs/1712.05044",
+        "note": "Abstract and methods describe the classifier and candidate validation."
+      }
+    ]
+  },
+  "facts": [
+    {
+      "topic": "AI",
+      "title": "An AI assistant changed how many support chats agents could resolve",
+      "claim": "In a study of 5,172 customer-support agents at one software company, access to an AI assistant increased issues resolved per hour by 15% on average.",
+      "context": "The tool suggested replies that agents could edit or ignore. Gains varied by experience, and the most experienced agents saw small declines in quality.",
+      "as_of": "2025 study of one company’s rollout",
+      "checked_on": "2026-11-17",
+      "sources": [
+        {
+          "title": "Quarterly Journal of Economics · Generative AI at Work",
+          "url": "https://doi.org/10.1093/QJE/QJAE044",
+          "note": "Abstract and introduction give the sample, average effect and variation."
+        }
+      ]
+    },
+    {
+      "topic": "Data centers",
+      "title": "Why some server racks face each other",
+      "claim": "Some air-cooled data centers arrange racks in alternating hot and cold aisles. Rack fronts draw in cool air from one aisle and exhaust hot air into the other.",
+      "context": "Barriers keep exhaust from mixing back into the intake. Energy savings depend on the cooling equipment and its controls.",
+      "as_of": "U.S. Department of Energy design guidance, 2024",
+      "checked_on": "2026-11-17",
+      "sources": [
+        {
+          "title": "U.S. Department of Energy · Data center design guide",
+          "url": "https://www.energy.gov/sites/default/files/2024-07/best-practice-guide-data-center-design.pdf",
+          "note": "Section 4.2 and figures 4-1 and 4-2 describe aisle separation and containment."
+        }
+      ]
+    }
+  ],
+  "reviewed_sha256": "f69a00477f7f510efce2d7630c5fdcd6207a8fc13cb2b0133ba3568b490448ea"
+}

@@ -1,0 +1,163 @@
+{
+  "slug": "2026-11-03",
+  "kind": "issue",
+  "number": "008",
+  "title": "Useful AI, from the clinic to the wider world",
+  "description": "Five developments in drug research, medical imaging, missed referrals, software security and access to learning—plus elephants spotted from space.",
+  "date": "2026-11-03",
+  "status": "reviewed",
+  "subject": "AI, Actually: Useful AI, from the clinic to the wider world",
+  "intro": "This week’s progress spans ambitious research and the work of making useful things reach people. Scientists explored better tools for cancer therapy and medical images. A clinic safety system caught missed referrals. Security engineers moved fixes into older software, and a new learning hub took limited connectivity seriously. Each is at a different stage, with different evidence behind the promise.\n\nIn this week’s closer look, we explore a broader possibility: as AI helps with more of the details, what could we become willing to attempt?",
+  "window_start": "2026-10-27",
+  "window_end": "2026-11-02",
+  "stories": [
+    {
+      "title": "AI helped researchers design a smaller component for cancer cell therapy",
+      "topic": "Drug-development research",
+      "stage": "Research",
+      "source_date": "2026-10-27",
+      "event_date": "October 27 report on research conducted over preceding months.",
+      "summary": "Generate Biomedicines scientists used Claude to propose designs for part of a CAR T-cell therapy, which equips immune cells to recognize cancer. Anthropic reports that a much shorter design improved receptor production and tumor-cell killing in laboratory tests. Shortening the genetic instructions could leave room for additional features researchers want to investigate.",
+      "ai_role": "Claude helped propose designs; scientists directed the work and physical experiments tested candidates.",
+      "why_it_matters": "Finding useful designs could help researchers develop more capable cell therapies, including efforts aimed at solid tumors.",
+      "caveat": "These are preclinical partner-reported results, not evidence of better outcomes in patients. A laboratory improvement still needs substantial development and safety testing.",
+      "sources": [
+        {
+          "title": "Anthropic: Early progress on accelerating drug development with Claude",
+          "url": "https://www.anthropic.com/research/early-progress-drug-development",
+          "note": "October 27; Generate case study. Partner technical report linked by Anthropic returned 403; no claim of independent verification."
+        }
+      ],
+      "my_take": "There is significant opportunity to use AI for good in medicine. The amount of paperwork alone to get something into a human body is enormous. Having more companies in this space should push things forward faster and help us improve more lives."
+    },
+    {
+      "title": "A medical-image model pairs predictions with highlighted visual evidence",
+      "topic": "Medical imaging",
+      "stage": "Research",
+      "source_date": "2026-10-29",
+      "event_date": "Nature Medicine journal publication October 29, 2026; earlier preprint exists.",
+      "summary": "Researchers introduced EVLF-FM, a model that classifies medical images, answers questions about them and highlights relevant image regions. The study evaluated multiple imaging types and included clinician assessment of its explanations.",
+      "ai_role": "The model connects medical images and text, generating predictions alongside visual and written explanations.",
+      "why_it_matters": "Better image analysis could help clinicians recognize disease. Showing relevant regions could also make an answer easier to examine and challenge.",
+      "caveat": "This is research evaluation, not proof of improved diagnosis or lives saved in clinical use. The model uses static two-dimensional inputs; prospective clinical testing remains necessary. Highlighting a region does not establish why a model reached its answer.",
+      "sources": [
+        {
+          "title": "Nature Medicine: A clinical multimodal vision language foundation model with fine-grain explainability",
+          "url": "https://www.nature.com/articles/s41591-026-04655-5",
+          "note": "October 29; abstract, evaluation overview and discussion limitations. Journal publication is the current development."
+        }
+      ],
+      "my_take": "Another example in medicine, but this time for the doctors. Doctors have so much to consider. If we can have accurate, unbiased analysis to help inform them, that could help them come to effective decisions sooner or catch things they may have otherwise missed."
+    },
+    {
+      "title": "An extra check caught specialist referrals that had fallen through the cracks",
+      "topic": "Patient-care follow-through",
+      "stage": "Pilot",
+      "source_date": "2026-10-30",
+      "event_date": "Peer-reviewed accepted research published early October 30, 2026.",
+      "summary": "Across seven primary-care clinics in Singapore, researchers tested MR-AI, a system that scans consultation notes for an intention to refer a patient without a corresponding referral order. It flagged 428 cases, of which clinicians verified 225 as missed referrals. The study reported increased detection after introducing the system.",
+      "ai_role": "AI reads notes to find possible gaps between a clinician’s documented plan and an order; people verify the alerts.",
+      "why_it_matters": "A referral that never gets placed can leave someone waiting for care. Finding the omission gives staff a chance to follow through.",
+      "caveat": "The reported sensitivity was 48.8%, so the system missed roughly half of true cases in the evaluation. This quasi-experimental study establishes detection results, not improved health outcomes; other safeguards remain important.",
+      "sources": [
+        {
+          "title": "npj Digital Medicine: Accuracy and impact of an AI safety system for missed specialist referrals in primary care",
+          "url": "https://www.nature.com/articles/s41746-026-03444-1",
+          "note": "October 30 accepted early version; accessible abstract assessed, not full Methods. 225 verified AI flags are distinct from 31 additional patient-reported cases."
+        }
+      ],
+      "my_take": "Back on the paperwork side of the house, it's easy for things to slip through the cracks: but AI can catch them. Have you ever had a referral not be made and have to follow up? AI can help prevent that saving valuable patient time."
+    },
+    {
+      "title": "AI helped move existing security fixes into older Linux releases",
+      "topic": "Software security",
+      "stage": "Deployed use",
+      "source_date": "2026-11-02",
+      "event_date": "November 2 report; reported stable-kernel fixes applied by October 29.",
+      "summary": "A security fix in the newest software does not automatically protect older supported versions. Trail of Bits reports that its AI-assisted project helped get fixes for 149 distinct known vulnerabilities into stable Linux kernel releases by October 29.",
+      "ai_role": "Codex helped identify missing fixes, adapt patches and assemble tests and review evidence. Engineers reviewed and submitted the work; maintainers accepted patches.",
+      "why_it_matters": "Older software supports essential services. Getting known fixes into supported versions can make protection available without requiring a disruptive upgrade.",
+      "caveat": "This count comes from the project’s own report. These were known vulnerabilities, not 149 newly discovered flaws. Fixes reaching release branches does not mean every affected computer has installed them, and adapted patches still need regression testing.",
+      "sources": [
+        {
+          "title": "Trail of Bits: Backporting security fixes at scale with Codex",
+          "url": "https://blog.trailofbits.com/2026/11/02/backporting-security-fixes-at-scale-with-codex/",
+          "note": "November 2; opening and final workflow sections. Linked tracker opened but no independently readable patch-by-patch verification obtained; count explicitly attributed."
+        }
+      ],
+      "my_take": "AI not only finds security vulnerabilities, it can help fix them. We often hear the sky is falling but the flip side of that coin is that we're also able to fix many issues and fix them quickly."
+    },
+    {
+      "title": "A new learning hub is designed around limited connectivity",
+      "topic": "Access to AI skills",
+      "stage": "Announcement",
+      "source_date": "2026-11-02",
+      "event_date": "Skilling Africa with Google launch announced November 2, 2026.",
+      "summary": "Google launched Skilling Africa, a free hub bringing together more than 15 training initiatives covering AI, digital skills and business topics. Google says learners can download short lessons and complete those modules offline. The hub also includes SCOUT, an AI study companion.",
+      "ai_role": "SCOUT answers questions and suggests learning steps and schedules; the hub also teaches AI skills.",
+      "why_it_matters": "Training is more reachable when it accommodates mobile devices, expensive data and intermittent connections. Consolidating resources could help learners find a useful starting point.",
+      "caveat": "This is a launch announcement, not measured improvement in learning or employment. Google’s three-million-learners-by-2030 figure is a target. The offline claim concerns downloaded lessons; it does not establish that the AI companion works offline.",
+      "sources": [
+        {
+          "title": "Google: Introducing Skilling Africa",
+          "url": "https://blog.google/intl/en-africa/unlocking-africas-ai-potential-introducing-skilling-africa-with-google/",
+          "note": "November 2; training hub, offline modules, SCOUT and launch sections. Existing programs bundled; future target distinguished from outcomes."
+        }
+      ],
+      "my_take": "Africa is a huge, budding economy. Education and opportunity are critical to their success. Getting access to AI education in remote areas could prove to be a catalyst for more growth."
+    }
+  ],
+  "historical_story": {
+    "title": "From the archive: spotting elephants from space",
+    "topic": "Wildlife conservation",
+    "stage": "Research",
+    "source_date": "2020-12-18",
+    "event_date": "Oxford announcement December 18, 2020; study used earlier satellite imagery.",
+    "summary": "In 2020, Oxford and collaborating researchers showed that a computer-vision model could detect African elephants in high-resolution satellite images with performance comparable to human image reviewers in the tested landscapes. The team trained it using labeled elephants in South Africa.",
+    "ai_role": "A neural network searched satellite images for elephants, helping automate a labor-intensive part of wildlife surveys.",
+    "why_it_matters": "Knowing where elephants are and how many remain helps conservation teams plan. Satellite-based detection offers another way to survey large areas without flying observers over each location.",
+    "caveat": "This was a research demonstration in particular landscapes. Image detection is not the same as preventing poaching or restoring populations, and the study did not establish those conservation outcomes.",
+    "sources": [
+      {
+        "title": "Oxford: Spotting elephants from space",
+        "url": "https://www.ox.ac.uk/news/2020-12-18-spotting-elephants-space-satellite-revolution",
+        "note": "December 18, 2020 institutional account; training data and human/model detection comparison. Scope restricted to evaluated imagery."
+      }
+    ],
+    "my_take": "You might think it'd be easy to track elephants, but the world is a big place. Even something as big as an elephant can be hard to find. Using satellite imagery and a model trained for it, this helps conservationists narrow their search and have more success."
+  },
+  "facts": [
+    {
+      "topic": "AI",
+      "title": "A high accuracy score can hide a useless detector",
+      "claim": "If only 1% of examples contain the thing being detected, a model that always says it is absent scores 99% accuracy while finding none of the positive cases.",
+      "context": "This is an illustrative arithmetic example, not a measured system. Recall asks what share of actual cases the model finds; precision asks what share of its alerts are correct. Both help make a headline score meaningful.",
+      "as_of": "General binary-classification metrics; illustrative 1% prevalence",
+      "checked_on": "2026-11-03",
+      "sources": [
+        {
+          "title": "Google Machine Learning Crash Course: Accuracy, recall and precision",
+          "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+          "note": "Accuracy section gives 1% example; recall and precision sections define denominators. Distinct from prior threshold-setting fact."
+        }
+      ]
+    },
+    {
+      "topic": "Data centers",
+      "title": "Backup batteries often bridge a short interruption",
+      "claim": "Data-center uninterruptible power supplies typically use batteries to maintain power for seconds to tens of minutes while generators start or equipment shuts down safely.",
+      "context": "A UPS is part of a reliability system. Its presence does not imply a facility can operate on batteries through a long outage; actual runtime depends on its design and load.",
+      "as_of": "General data-center UPS operation described by U.S. ENERGY STAR; not a runtime claim about a particular site",
+      "checked_on": "2026-11-03",
+      "sources": [
+        {
+          "title": "ENERGY STAR: Reduce energy loss from uninterruptible power supply systems",
+          "url": "https://www.energystar.gov/products/data_center_equipment/16-more-ways-cut-energy-waste-data-center/reduce-energy-losses-uninterruptible-power-supply-ups-systems",
+          "note": "Opening paragraph describes typical battery duration and bridge to generators or safe shutdown. No dated efficiency or savings figures reused."
+        }
+      ]
+    }
+  ],
+  "feature_slug": "when-the-details-get-cheaper",
+  "reviewed_sha256": "79f3fcb6f7b1d353c0c4d8b76af7ce9fd050aa7dd086293ad1c8121e8dd6b70b"
+}

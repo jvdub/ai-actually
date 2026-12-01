@@ -44,12 +44,12 @@ def present(slug,root=p.ROOT):
     st=status(slug,root)
     lines=["# "+d["title"],"",d["window_start"]+" through "+d["window_end"],"",d["intro"],""]
     for story in d["stories"]:
-        lines += ["## "+story["title"],"",story["summary"],"","**AI's role:** "+story["ai_role"],"","**Why it matters:** "+story["why_it_matters"],"","**Keep in mind:** "+story["caveat"],""]
+        lines += ["## "+story["title"],"",story["summary"],"","**AI's role:** "+story["ai_role"],"","**Why it matters:** "+story["why_it_matters"],"",((story["caveat"]+"\n\n**My take:** "+story["my_take"]) if story.get("my_take") else "**Keep in mind:** "+story["caveat"]),""]
         lines += ["- ["+x["title"]+"]("+x["url"]+")" for x in story["sources"]]
         lines += [""]
     if d.get("historical_story"):
         story=d["historical_story"]
-        lines += ["## From the archive ("+story["source_date"][:4]+"): "+story["title"],"",story["summary"],"","**AI's role:** "+story["ai_role"],"","**Why it matters:** "+story["why_it_matters"],"","**Keep in mind:** "+story["caveat"],""]
+        lines += ["## From the archive ("+story["source_date"][:4]+"): "+story["title"],"",story["summary"],"","**AI's role:** "+story["ai_role"],"","**Why it matters:** "+story["why_it_matters"],"",((story["caveat"]+"\n\n**My take:** "+story["my_take"]) if story.get("my_take") else "**Keep in mind:** "+story["caveat"]),""]
         lines += ["- ["+x["title"]+"]("+x["url"]+")" for x in story["sources"]]
         lines += [""]
     lines += ["## Two facts, with context",""]

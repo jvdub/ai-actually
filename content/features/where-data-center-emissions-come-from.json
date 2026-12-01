@@ -1,0 +1,47 @@
+{
+  "slug": "where-data-center-emissions-come-from",
+  "kind": "feature",
+  "date": "2026-11-17",
+  "status": "published",
+  "title": "The data center is coming. What happens when its power plant comes too?",
+  "description": "For Utah residents, the AI build-out raises practical questions about valley air, desert water, and where all that heat goes.",
+  "sources": [
+    {
+      "title": "Eagle Mountain City · Data center projects",
+      "url": "https://eaglemountain.gov/data-centers-in-eagle-mountain/",
+      "note": "City-listed project status and two planned gas facilities. These are city statements, not findings about actual environmental effects."
+    },
+    {
+      "title": "Eagle Mountain · Williams hearing notice",
+      "url": "https://www.utah.gov/pmn/files/1390537.pdf",
+      "note": "February 2026 hearing notice identifies the purpose of the proposed gas facility."
+    },
+    {
+      "title": "Harvard Chan School · Study summary",
+      "url": "https://hsph.harvard.edu/news/hyperscale-data-centers-energy-consumption-carbon-emissions-newly-estimated-by-researchers/",
+      "note": "Study population, dates, central estimates and regional grid accounting."
+    },
+    {
+      "title": "EPA · Engine exhaust",
+      "url": "https://www.epa.gov/natural-gas-star-program/engine-exhaust",
+      "note": "Combustion pollutants and variability with equipment and operation."
+    },
+    {
+      "title": "Utah DEQ · Understanding air quality",
+      "url": "https://deq.utah.gov/daq/understanding-utahs-air-quality",
+      "note": "Inversion mechanism and summer ozone formation."
+    },
+    {
+      "title": "EPA · Air, animals and plants",
+      "url": "https://www.epa.gov/air-quality/air-animals-and-plants",
+      "note": "Ozone effects on sensitive vegetation."
+    },
+    {
+      "title": "EIA · Dry cooling",
+      "url": "https://www.eia.gov/TODAYinENERGY/detail.php?id=36773",
+      "note": "Steam-cycle cooling, water savings and efficiency tradeoffs."
+    }
+  ],
+  "body": "I’m comfortable with data centers coming to Eagle Mountain. I use AI, I build with it, and I can see why we need the infrastructure. But when a data center comes with its own natural gas power plant, I have more questions.\n\nWhat happens to the air we breathe? Where does the heat go? How much water does the whole project need in August? And what happens when several projects are running at once?\n\nThose questions are becoming practical here. Eagle Mountain lists Meta’s campus as expanding, QTS as under construction and expanding, and Google’s site as not started. The city also says two natural gas generation facilities are planned. A February hearing notice describes a Williams facility intended to support Meta’s expansion. Each project’s eventual operation still depends on its specific plans and permits. [Eagle Mountain’s project overview](https://eaglemountain.gov/data-centers-in-eagle-mountain/) · [Williams hearing notice](https://www.utah.gov/pmn/files/1390537.pdf)\n\nA new national study gives us somewhere to start. It also shows why we need to keep asking questions closer to home.\n\n## Follow the electricity\n\nA Harvard-led team studied 403 large U.S. data centers over the period from May 2024 through April 2025. Their central estimate put electricity use at about 82 terawatt-hours, with 25.7 million metric tons of associated carbon dioxide. They estimated electricity consumption under different operating assumptions, then used regional power-generation data to attribute emissions. The facilities support AI alongside other computing services. [Harvard’s study summary](https://hsph.harvard.edu/news/hyperscale-data-centers-energy-consumption-carbon-emissions-newly-estimated-by-researchers/)\n\nThat regional step matters. Two facilities can use the same amount of electricity and have different carbon footprints because the generators supplying them burn different fuels.\n\nFor a Utah resident, though, the next question is what changes when a new power plant is built beside the computers. Regional averages can help describe a footprint. A new facility brings specific exhaust stacks, equipment, operating hours, and neighbors. Understanding its effects means looking at those details.\n\n## What goes into our valley air?\n\nNatural gas combustion releases carbon dioxide as well as air pollutants such as nitrogen oxides. The amount depends on the equipment, its operation, and its emissions controls. We need that information for the proposed plants before estimating what residents will experience. [EPA on combustion emissions](https://www.epa.gov/natural-gas-star-program/engine-exhaust)\n\nHere in Utah, weather and geography make that question especially important. During winter inversions, a layer of warmer air limits mixing and pollution can build near the ground. In summer, nitrogen oxides and volatile organic compounds react in sunlight and heat to form ozone. [Utah DEQ’s air-quality explanation](https://deq.utah.gov/daq/understanding-utahs-air-quality)\n\nSo I’d want to see the expected contribution from all the proposed facilities together, including conditions when the air is already poor. A plant’s emissions in tons per year tell us one thing. The concentration reaching a neighborhood on a bad day tells us something residents can relate to more directly.\n\nThe ecosystem belongs in that discussion too. Ozone can damage sensitive plants and reduce photosynthesis, affecting their ability to grow and repair themselves. To work out the risk here, we’d need estimates of exposure where those plants actually grow. [EPA on air pollution and ecosystems](https://www.epa.gov/air-quality/air-animals-and-plants)\n\n## The heat has to go somewhere\n\nGenerating electricity from natural gas releases heat. Using the electricity in a data center releases more heat through the equipment and cooling systems. Put the generation and the computing on the same campus and both belong in the assessment.\n\nHere’s an illustrative calculation. Suppose a plant converts 40% of the fuel’s energy into electricity and supplies a steady 200 megawatts to the computers. It needs 500 megawatts of fuel energy. Roughly 300 megawatts leaves the generation process as heat, and the 200 megawatts used by the computing equipment ultimately becomes heat too. Before any useful heat recovery, the combined system releases roughly 500 megawatts. The assumed efficiency and output are examples.\n\nWhat would that do to temperatures beyond the property line? We need a local assessment to answer. Exhaust height and temperature, cooling design, winds, terrain, and the time of day all affect how the heat disperses. Multiplying megawatts alone cannot give us a credible forecast for the valley.\n\nI’d want the public discussion to include that forecast, its assumptions, and measurements to check it after operation begins.\n\n## Saving water changes the engineering choices\n\nA desert makes cooling design a consequential choice. Some generating plants use a steam cycle that needs cooling to condense the steam back into water. Dry cooling can sharply reduce water use, while requiring more energy and reducing overall efficiency compared with wet cooling. Those choices need to be evaluated for the actual plant design. [EIA’s explanation of dry cooling](https://www.eia.gov/TODAYinENERGY/detail.php?id=36773)\n\nThe data center and power plant also need separate water budgets. A statement about water saved inside the computing buildings leaves another question about the equipment generating their electricity.\n\nI’d ask for annual consumption, peak summer demand, the water source, and how operation changes during drought or extreme heat. Then I’d ask how those commitments will be measured.\n\n## What I’d want before the next approval\n\nThe national study makes the scale easier to see. The local work is to connect that scale to a particular place.\n\nFor Eagle Mountain, that means a public account of the expected operating hours, emissions, cooling water, heat release, and noise from the projects being proposed. It means examining their combined effects alongside existing development. It also means identifying who checks the predictions and what happens if actual operation exceeds them.\n\nI want the useful technology. I also want to understand the infrastructure we’re agreeing to live beside for decades. Developers, utilities, cities, and state regulators can make that conversation much more concrete by putting the project assumptions and results where residents can examine them.\n",
+  "reviewed_sha256": "f23f12723de3139a5c26f1a6495c245d7b2b679d4b8b9dd70fc56a79eaa067d1"
+}

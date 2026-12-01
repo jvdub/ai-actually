@@ -117,8 +117,17 @@ def page(title,description,body,cfg,path="/",draft=False):
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>{esc(title)} — AI, Actually</title><meta name="description" content="{esc(description)}">{canonical}{robot}<meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(description)}"><link rel="stylesheet" href="/styles.css"><link rel="icon" href="/favicon.svg" type="image/svg+xml"></head><body><a class="skip" href="#main">Skip to content</a><header><div class="wrap"><div class="top"><a class="brand" href="/">AI<span>,</span> Actually<span>.</span></a><nav aria-label="Main navigation"><a href="/archive/">The roundup</a><a href="/features/">A closer look</a><a href="/about/">About</a>{signup}</nav></div></div></header>{body}<footer class="wrap"><div class="footer"><span>AI, Actually. &nbsp; Hope, with context.</span><nav aria-label="Publication information"><a href="/standards/">Editorial standards</a><a href="/corrections/">Corrections</a><a href="/privacy/">Privacy</a></nav></div></footer></body></html>'''
 def sources_html(sources):
     return "<ul>"+"".join(f'<li><a href="{esc(s["url"])}">{esc(s["title"])}</a>'+(" · "+esc(s["note"]) if s.get("note") else "")+"</li>" for s in sources)+"</ul>"
+def story_callout(s,email=False):
+    take=s.get("my_take")
+    label="My Take" if take else "Keep in mind:"
+    if s.get("caveat_in_sources") and not take:return ""
+    content=take if take else s["caveat"]
+    limits=("<p>"+inline(s["caveat"])+"</p>") if take and not s.get("caveat_in_sources") else ""
+    if email:
+        return limits+'<div style="border-left:3px solid #2358dc;padding:4px 0 4px 14px;margin:19px 0 18px;color:#4a576b;font-size:15px;line-height:1.6"><strong style="color:#172336">'+label+'</strong> '+inline(content)+'</div>'
+    return limits+'<div class="caveat"><strong>'+label+'</strong> '+inline(content)+'</div>'
 def story_html(s,idx):
-    return f'''<article class="story"><div class="meta"><span class="tag">{esc(s["topic"])}</span><span>{esc(s["stage"])}</span><time datetime="{esc(s["source_date"])}">{esc(s["source_date"])}</time></div><h2>{esc(s["title"])}</h2>{markdown(s["summary"])}<p><strong>AI’s role:</strong> {inline(s["ai_role"])}</p><p><strong>Why it matters:</strong> {inline(s["why_it_matters"])}</p><div class="caveat"><strong>Keep in mind:</strong> {inline(s["caveat"])}</div><details><summary>Sources &amp; timing</summary><p>{esc(s["event_date"])}</p>{sources_html(s["sources"])}</details></article>'''
+    return f'''<article class="story"><div class="meta"><span class="tag">{esc(s["topic"])}</span><span>{esc(s["stage"])}</span><time datetime="{esc(s["source_date"])}">{esc(s["source_date"])}</time></div><h2>{esc(s["title"])}</h2>{markdown(s["summary"])}<p><strong>AI’s role:</strong> {inline(s["ai_role"])}</p><p><strong>Why it matters:</strong> {inline(s["why_it_matters"])}</p>{story_callout(s)}<details><summary>Sources &amp; timing</summary><p>{esc(s["event_date"])}</p>{sources_html(s["sources"])}{markdown(s["caveat"]) if s.get("caveat_in_sources") else ""}</details></article>'''
 def facts_html(facts,email=False):
     if not facts:return ""
     cards=[]
@@ -168,7 +177,7 @@ def email_html(d,cfg):
             '<div style="font-size:16px;line-height:1.62;color:#172336">'+markdown(s["summary"])+'</div>'
             '<p style="font-size:16px;line-height:1.6;margin:16px 0"><strong>AI’s role:</strong> '+inline(s["ai_role"])+'</p>'
             '<p style="font-size:16px;line-height:1.6;margin:16px 0"><strong>Why it matters:</strong> '+inline(s["why_it_matters"])+'</p>'
-            '<div style="border-left:3px solid #2358dc;padding:4px 0 4px 14px;margin:19px 0 18px;color:#4a576b;font-size:15px;line-height:1.6"><strong style="color:#172336">Keep in mind:</strong> '+inline(s["caveat"])+'</div>'
+            +story_callout(s,email=True)+
             '<div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.55;color:#526078;margin:0 0 14px">'+sources_html(s["sources"])+'</div>'
             '</div>'
         )

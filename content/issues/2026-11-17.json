@@ -1,0 +1,139 @@
+{
+  "slug": "2026-11-17",
+  "kind": "issue",
+  "number": "010",
+  "date": "2026-11-17",
+  "status": "published",
+  "title": "What can we measure about AI?",
+  "description": "AI labels live heart ultrasound, helps model unfamiliar climate scenarios, and gives us reasons to ask better questions about evidence and electricity.",
+  "subject": "AI, Actually · What can we measure about AI?",
+  "intro": "This week, AI labels the structures inside a beating heart and helps researchers explore unfamiliar climate scenarios. We also look at a tool for making health technology decisions. In the deep dive, we follow the electricity behind 403 large data centers.",
+  "window_start": "2026-11-10",
+  "window_end": "2026-11-16",
+  "stories": [
+    {
+      "title": "WHO and OECD give health officials a way to assess new technology",
+      "topic": "Health policy",
+      "stage": "Announcement",
+      "source_date": "2026-11-10",
+      "event_date": "WHO and OECD released TArGET Health on November 10, 2026.",
+      "summary": "WHO and OECD launched a guide that helps health officials describe a technology, weigh its risks and benefits, and consider how to oversee it.",
+      "ai_role": "AI in health is one use case for the guide.",
+      "why_it_matters": "It gives patients, clinicians, and regulators a way to discuss the same evidence.",
+      "caveat": "Early testing used a genetic biocontrol case in a workshop.",
+      "sources": [
+        {
+          "title": "WHO and OECD · TArGET Health",
+          "url": "https://www.who.int/publications/m/item/target-health--tool-for-the-anticipatory-governance-of-emerging-technologies-in-health",
+          "note": "Overview and consultation sections describe the tool and its initial workshop."
+        }
+      ],
+      "my_take": "This is an important step in safely adopting AI in the healthcare space. Standards and regulations are a central part of this field. Establishing a way to evaluate new technology, especially those that use AI, will help us safely adopt and quickly assess new capabilities and tools as they become available. While not the flashiest story, this one is an important step.",
+      "caveat_in_sources": true
+    },
+    {
+      "title": "AI labeled live ultrasound during three heart procedures",
+      "topic": "Heart health",
+      "stage": "Research",
+      "source_date": "2026-11-13",
+      "event_date": "The study was published November 13, 2026. The live tests took place before publication.",
+      "summary": "A team led by Tianjin University evaluated its system on ultrasound data from 350 patients across three centers and tested it live during three procedures for atrial fibrillation.",
+      "ai_role": "The model labels heart structures and identifies ultrasound views.",
+      "why_it_matters": "On-screen labels could help clinicians interpret difficult images.",
+      "caveat": "The live test demonstrated real-time operation. Patient benefit remains untested.",
+      "sources": [
+        {
+          "title": "Frontiers in Cardiovascular Medicine · AI-ICE study",
+          "url": "https://www.frontiersin.org/journals/cardiovascular-medicine/articles/10.3389/fcvm.2026.1992965/pdf",
+          "note": "Abstract and section 3.6 cover the multicenter evaluation and three live procedures."
+        }
+      ],
+      "my_take": "While the real benefit of this remains to be seen, this is a promising application. It's one thing to identify pictures of things, it's another to do it in real time in a real scan. If this proves reliable, this can help doctors in the very moment they're performing an ultrasound to identify healthy anatomy or abnormalities that need to be addressed with greater speed and accuracy.",
+      "caveat_in_sources": true
+    },
+    {
+      "title": "Unusual training scenarios helped a climate model handle surprises",
+      "topic": "Climate science",
+      "stage": "Research",
+      "source_date": "2026-11-13",
+      "event_date": "MIT reported the study November 12, 2026. PNAS lists November 13, 2026.",
+      "summary": "MIT researchers designed deliberately unusual emissions scenarios to train a fast climate emulator.",
+      "ai_role": "The emulator learned to reproduce the outputs of a larger, physics-based simulator on unfamiliar scenarios.",
+      "why_it_matters": "A faster model could help researchers test more what-if questions.",
+      "caveat": "The evaluation measured agreement with a simulator. Real-world projections still depend on that simulator's assumptions.",
+      "sources": [
+        {
+          "title": "PNAS · Optimal scenario design for climate emulation",
+          "url": "https://www.pnas.org/doi/10.1073/pnas.2620731123",
+          "note": "Significance and abstract cover the training design and tests on unfamiliar scenarios."
+        },
+        {
+          "title": "MIT News · Climate emulators",
+          "url": "https://news.mit.edu/2026/new-research-could-lead-faster-trustworthy-ai-models-climate-prediction-1112",
+          "note": "November 12 report explains the training scenarios and links to the underlying study."
+        }
+      ],
+      "my_take": "This feels like a Dr. Strange scenario. Faster models help us evaluate more \"what if\" scenarios. Faster evaluation means we can learn more in a shorter amount of time potentially accelerating climate research. This is particularly important as we go through the AI data center build-out as we've never before had a need for so much power production, emissions control, and heat dissipation as we do now.",
+      "caveat_in_sources": true
+    }
+  ],
+  "historical_story": {
+    "title": "When reasoning models could spend more time on a hard problem",
+    "topic": "Reasoning models",
+    "stage": "Research",
+    "source_date": "2024-12-20",
+    "event_date": "ARC Prize presented o3-preview results on December 20, 2024. The public o3 launch followed on April 16, 2025.",
+    "summary": "In December 2024, OpenAI’s o3 preview solved 75.7% of a held-out set of pattern puzzles at the lower of two tested compute budgets. With more compute, it reached 87.5%.",
+    "ai_role": "The model used more computation at answer time on the higher-scoring run.",
+    "why_it_matters": "The shift became practical when public o3 could combine tools such as browsing and Python during a single task.",
+    "caveat": "The scores describe one preview on one benchmark. The higher-scoring run used about 172 times the compute.",
+    "sources": [
+      {
+        "title": "ARC Prize · December 2024 o3 preview evaluation",
+        "url": "https://arcprize.org/blog/oai-o3-pub-breakthrough",
+        "note": "Reports preview results at two compute budgets on the semi-private ARC-AGI-1 evaluation."
+      },
+      {
+        "title": "OpenAI · April 2025 o3 and o4-mini launch",
+        "url": "https://openai.com/index/introducing-o3-and-o4-mini/?content_language=English",
+        "note": "Describes the released reasoning models and their ability to combine tools."
+      }
+    ],
+    "caveat_in_sources": true
+  },
+  "facts": [
+    {
+      "topic": "AI",
+      "title": "Finding more cases and raising fewer false alarms are different goals",
+      "claim": "Recall measures what fraction of real cases a classifier finds. Precision measures what fraction of its alerts are correct.",
+      "context": "If a system finds 8 of 10 real cases and raises 20 alerts in total, recall is 80% and precision is 40%.",
+      "as_of": "Binary classification metrics",
+      "checked_on": "2026-11-16",
+      "sources": [
+        {
+          "title": "Google Machine Learning Crash Course · Classification metrics",
+          "url": "https://developers.google.com/machine-learning/crash-course/classification/accuracy-precision-recall",
+          "note": "Precision and recall sections define what each metric counts."
+        }
+      ]
+    },
+    {
+      "topic": "Data centers",
+      "title": "A megawatt and a megawatt-hour describe different things",
+      "claim": "Megawatts measure the rate of electricity use. Megawatt-hours measure how much electricity was used over time.",
+      "context": "A facility drawing a steady 50 MW for 24 hours uses 1,200 MWh. A capacity figure alone leaves the operating load and duration open.",
+      "as_of": "Electricity measurement units",
+      "checked_on": "2026-11-16",
+      "sources": [
+        {
+          "title": "U.S. Energy Information Administration · Measuring electricity",
+          "url": "https://www.eia.gov/energyexplained/electricity/measuring-electricity.php",
+          "note": "Explains watts and watt-hours using power over time."
+        }
+      ]
+    }
+  ],
+  "feature_slug": "where-data-center-emissions-come-from",
+  "research_notes": "Three current stories after editor feedback. Personal takes supplied verbatim by the editor. The data center news brief was removed. The linked data center deep dive remains. o3-preview is a provisional archive selection with no personal take supplied. Evidence limitations appear with source details. The emissions feature uses the published estimate, which differs from earlier preprints.",
+  "reviewed_sha256": "9fbfd318981fb63268f7f9d9e6fb86f621ec05a921a61b2fbb464bd23a8ea9f3"
+}
